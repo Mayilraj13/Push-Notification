@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}Seller Registration{% endblock %}
+
+{% block content %}
+<h2>Seller Registration</h2>
+<form method="POST">
+    {{ form.hidden_tag() }}
+    {{ form.business_name.label }} {{ form.business_name }}
+    {{ form.owner_name.label }} {{ form.owner_name }}
+    {{ form.email.label }} {{ form.email }}
+    {{ form.phone.label }} {{ form.phone }}
+    {{ form.password.label }} {{ form.password }}
+    {{ form.confirm_password.label }} {{ form.confirm_password }}
+    {{ form.business_type.label }} {{ form.business_type }}
+    {{ form.gst_number.label }} {{ form.gst_number }}
+    {{ form.business_address.label }} {{ form.business_address }}
+    {{ form.city.label }} {{ form.city }}
+    {{ form.state.label }} {{ form.state }}
+    {{ form.pincode.label }} {{ form.pincode }}
+    {{ form.business_category.label }} {{ form.business_category }}
+    {{ form.years_in_business.label }} {{ form.years_in_business }}
+    {{ form.terms }} {{ form.terms.label }}
+    {{ form.submit }}
+</form>
+{% endblock %}

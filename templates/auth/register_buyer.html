@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}Buyer Registration{% endblock %}
+
+{% block content %}
+<h2>Buyer Registration</h2>
+<form method="POST">
+    {{ form.hidden_tag() }}
+    {{ form.full_name.label }} {{ form.full_name }}
+    {{ form.email.label }} {{ form.email }}
+    {{ form.phone.label }} {{ form.phone }}
+    {{ form.password.label }} {{ form.password }}
+    {{ form.confirm_password.label }} {{ form.confirm_password }}
+    {{ form.city.label }} {{ form.city }}
+    {{ form.state.label }} {{ form.state }}
+    {{ form.pincode.label }} {{ form.pincode }}
+    {{ form.date_of_birth.label }} {{ form.date_of_birth }}
+    {{ form.gender.label }} {{ form.gender }}
+    {{ form.preferred_language.label }} {{ form.preferred_language }}
+    {{ form.terms }} {{ form.terms.label }}
+    {{ form.submit }}
+</form>
+{% endblock %}
